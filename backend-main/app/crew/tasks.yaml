@@ -1,0 +1,9 @@
+research_task:
+  description: >
+    Analyze the research findings for ingredients
+    and summarize health concerns briefly.
+
+audit_task:
+  description: >
+    Based on the score and research summary,
+    generate a structured product health report.

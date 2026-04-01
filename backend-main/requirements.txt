@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+httpx
+crewai
+pyyaml
+cachetools
+python-dotenv
